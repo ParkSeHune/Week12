@@ -43,7 +43,7 @@ namespace Game.Core.Tests
             // r = 10 diff
             // r = 10 event
             // r = 10 grade
-            // grade = a
+            // 60초는 A 등급의 시작 경계값이다.
             Assert.AreEqual(10, reward);
             Assert.AreEqual("A", sut.grade);
         }
